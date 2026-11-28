@@ -24,7 +24,7 @@
 
     /* ── Box ── */
     .terminal {
-      max-width: 960px;
+      max-width: 1100px;
       margin: 0 auto;
       position: relative;
     }
@@ -42,21 +42,21 @@
       color: #ffffff;
     }
 
-    .site-name {
-  display: block;
-  font-size: 1.1rem;
-  font-weight: bold;
-  color: #574338;
-  text-decoration: none;
-  margin-bottom: 3rem;
-}
+    /* ── Two-column layout: sidebar + content ── */
+    .layout {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 2rem;
+    }
 
-    /* ── Two-column layout: menu + content ── */
-.layout {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 2rem;
-}
+    .site-name {
+      display: block;
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #574338;
+      text-decoration: none;
+      margin-bottom: 3rem;
+    }
 
     .site-nav {
       display: flex;
@@ -79,26 +79,9 @@
       font-weight: bold;
     }
 
-    /* ── Prompt ── */
-    .prompt {
-      font-size: 0.9rem;
-      margin-bottom: 2rem;
-    }
-    .prompt-host { color: #574338; }
-    .prompt-path { color: #ffffff; }
-
-    /* ── Header ── */
+    /* ── Content header ── */
     .cv-header {
-      padding-bottom: 1.5rem;
       margin-bottom: 2rem;
-    }
-
-    .cv-name {
-      font-size: 1.6rem;
-      font-weight: bold;
-      color: #574338;
-      letter-spacing: 0.04em;
-      margin-bottom: 0.3rem;
     }
 
     .cv-title {
@@ -209,16 +192,20 @@
     }
 
     /* ── Phones ── */
-    @media (max-width: 600px) {
+    @media (max-width: 700px) {
       .text-box {
         padding: 2rem 1.5rem;
       }
       .layout {
         grid-template-columns: 1fr;
       }
+      .site-name {
+        margin-bottom: 1.5rem;
+      }
       .site-nav {
         flex-direction: row;
         gap: 1.5rem;
+        margin-bottom: 2rem;
       }
       .entry {
         grid-template-columns: 1fr;
@@ -237,21 +224,16 @@
 
     <div class="layout">
 
-      <nav class="site-nav">
-        <div class="sidebar">
-  <a class="site-name" href="index.html">★ Stella Harden ★</a>
+      <div class="sidebar">
+        <a class="site-name" href="index.html">★ Stella Harden ★</a>
 
-  <nav class="site-nav">
-    <a href="index.html" class="active">about</a>
-    <a href="cv.html">cv</a>
-  </nav>
-</div>
+        <nav class="site-nav">
+          <a href="index.html">about</a>
+          <a href="cv.html" class="active">cv</a>
+        </nav>
+      </div>
 
       <main class="content">
-
-        <div class="prompt">
-          <span class="prompt-host">stellaharden:</span><span class="prompt-path">cv</span>
-        </div>
 
         <div class="cv-header">
           <div class="cv-title">Interests: mixed methods GIScience; pedestrian mobilities; health equity</div>
