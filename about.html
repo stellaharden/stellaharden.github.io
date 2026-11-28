@@ -26,10 +26,11 @@
     }
 
     /* ── Layout ── */
-    .terminal {
-      max-width: 720px;
-      margin: 0 auto;
-    }
+.terminal {
+  max-width: 720px;
+  margin: 0 auto;
+  position: relative;
+}
 
     /* ── Prompt bar ── */
     .prompt {
@@ -78,6 +79,13 @@
       text-decoration: underline;
     }
 
+    .corner-star {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  font-size: 1.5rem;
+  color: #668000;
+}
     /* ── Sections ── */
     .section {
       margin-bottom: 2.25rem;
@@ -180,6 +188,10 @@
 </head>
 <body>
   <div class="terminal text-box">
+  <span class="corner-star">★</span>
+
+  <a class="back-link" href="index.html">← home</a>
+  ...
 
     <a class="back-link" href="index.html">← home</a>
 
