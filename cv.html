@@ -42,6 +42,15 @@
       color: #ffffff;
     }
 
+    .site-name {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #574338;
+  text-decoration: none;
+  margin-bottom: 3rem;
+}
+
     /* ── Two-column layout: menu + content ── */
     .layout {
       display: grid;
@@ -229,9 +238,14 @@
     <div class="layout">
 
       <nav class="site-nav">
-        <a href="index.html">about</a>
-        <a href="cv.html" class="active">cv</a>
-      </nav>
+        <div class="sidebar">
+  <a class="site-name" href="index.html">★ Stella Harden ★</a>
+
+  <nav class="site-nav">
+    <a href="index.html" class="active">about</a>
+    <a href="cv.html">cv</a>
+  </nav>
+</div>
 
       <main class="content">
 
@@ -240,7 +254,6 @@
         </div>
 
         <div class="cv-header">
-          <div class="cv-name">Stella Harden</div>
           <div class="cv-title">Interests: mixed methods GIScience; pedestrian mobilities; health equity</div>
           <div class="cv-contact">
             <span><a href="mailto:stellaharden@proton.me">stellaharden@proton.me</a></span>
