@@ -22,8 +22,8 @@
 }
   .text-box {
   background-color: #ccb1a2;
-  padding: 0.5rem;
-  }
+  padding: 2rem 4rem;
+}
 
     /* ── Layout ── */
     .terminal {
@@ -181,32 +181,24 @@
   </style>
 </head>
 <body>
+  <div class="terminal text-box">
 
-  <div class="terminal">
-
-    <!-- Back link -->
     <a class="back-link" href="index.html">← home</a>
 
-    <!-- Prompt -->
     <div class="prompt">
-      <span class="prompt-host">stellaharden</span><!--
-      --><span class="prompt-path">:cv</span>
+      <span class="prompt-host">stellaharden</span><span class="prompt-path">:cv</span>
     </div>
 
-    <!-- Header -->
     <div class="cv-header">
       <div class="cv-name">Stella Harden</div>
-      <div class="cv-title"> </div>
+      <div class="cv-title">Interests: mixed methods GIScience; pedestrian mobilities; health equity</div>
       <div class="cv-contact">
         <span><a href="mailto:stellaharden@proton.me">stellaharden@proton.me</a></span>
         <span><a href="https://www.researchgate.net/profile/Stella-Harden?ev=hdr_xprf">researchgate</a></span>
         <span>Saskatoon, SK, Canada</span>
-         <p style="font-size: 0.82rem; color: #6b6b6b; line-height: 1.7;">
-        <span></span>interests: mixed methods GIScience; pedestrian mobilities; health equity</span>
-      </p>
       </div>
-  
-    <!-- Education -->
+    </div> <!-- cv-header now closed -->
+
     <div class="section">
       <div class="section-label">Education</div>
 
@@ -215,67 +207,38 @@
         <div class="entry-date">2021 — 2026</div>
         <div class="entry-role">PhD Geography</div>
         <div class="entry-location">Burnaby, BC</div>
-        <div class="entry-desc">
-          Supervisor: Nadine Schuurman
-        </div>
-       
-        <div class="entry">
+        <div class="entry-desc">Supervisor: Nadine Schuurman</div>
+      </div> <!-- each entry closed before the next -->
+
+      <div class="entry">
         <div class="entry-org">Appalachian State University</div>
         <div class="entry-date">2019 — 2021</div>
         <div class="entry-role">MA Geography</div>
         <div class="entry-location">Boone, NC</div>
-        <div class="entry-desc">
-          Supervisor: Maggie Sugg
-        </div>
-        
-        <div class="entry">
+        <div class="entry-desc">Supervisor: Maggie Sugg</div>
+      </div>
+
+      <div class="entry">
         <div class="entry-org">Appalachian State University</div>
         <div class="entry-date">2016 — 2019</div>
         <div class="entry-role">BSc Geography</div>
         <div class="entry-location">Boone, NC</div>
-        <div class="entry-desc">
-          Summa Cum Laude. Political Science Minor.
-        </div>
+        <div class="entry-desc">Summa Cum Laude. Political Science Minor.</div>
       </div>
     </div>
-    </div>
-    </div>
-  </div>
 
-        <!-- Publications -->
     <div class="section">
       <div class="section-label">Publications</div>
 
       <div class="entry">
-        <div class="entry-org"> Where Do People Run? Comparing Environmental Correlates of Running in Halifax and Vancouver.</div>
-        <div class="entry-date">Frontiers in Sports and Active Living (Submitted) </div>
+        <div class="entry-org">Where Do People Run? Comparing Environmental Correlates of Running in Halifax and Vancouver.</div>
+        <div class="entry-date">Frontiers in Sports and Active Living (Submitted)</div>
         <div class="entry-role">Harden, S.R., Schuurman, N., and Tegart, A.</div>
-        <div class="entry-location"> </div>
-        <div class="entry-desc">
-           
-        </div>
-       
-        <div class="entry">
-        <div class="entry-org">X</div>
-        <div class="entry-date">X</div>
-        <div class="entry-role">X</div>
-        <div class="entry-location"> </div>
-        <div class="entry-desc">
-           
-        </div>
-        
-        <div class="entry">
-        <div class="entry-org">X</div>
-        <div class="entry-date">X</div>
-        <div class="entry-role">X</div>
-        <div class="entry-location"> </div>
-        <div class="entry-desc">
-           
-        </div>
       </div>
+
+      <!-- copy the entry block above for each new publication -->
     </div>
-    </div>
-    </div>
-  </div>
+
+  </div> <!-- closes terminal/text-box -->
 </body>
 </html>
