@@ -1,1 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Stella Harden</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      background-color: #ccb1a2;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+  background-image: url('36100008.JPG');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  padding: 3rem 2rem;
+}
+  .text-box {
+  background-color: #ccb1a2;
+  padding: 2rem 4rem;
+}
 
+    /* ── Layout ── */
+    .terminal {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    /* ── Prompt bar ── */
+    .prompt {
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+    .prompt-user  { color: #ffffff; }
+    .prompt-at    { color: #ffffff; }
+    .prompt-host  { color: #574338; }
+    .prompt-path  { color: #ffffff; }
+
+    /* ── Name / title header ── */
+    .cv-header {
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .cv-name {
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #574338;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.3rem;
+    }
+
+    .cv-title {
+      font-size: 0.85rem;
+      color: #ffffff;
+      margin-bottom: 1rem;
+    }
+
+.cv-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.5rem;
+  font-size: 0.8rem;
+  color: #574338;
+}
+
+.cv-contact a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cv-contact a:hover {
+  text-decoration: underline;
+}
+
+    /* ── Sections ── */
+    .section {
+      margin-bottom: 2.25rem;
+    }
+
+    .section-label {
+      font-size: 0.7rem;
+      font-weight: bold;
+      color: #574338;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border-bottom: 1px solid #1e1e1e;
+      padding-bottom: 0.4rem;
+      margin-bottom: 1.2rem;
+    }
+
+    /* ── Entry (job / degree / project) ── */
+    .entry {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0 1rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-org {
+      font-size: 0.9rem;
+      font-weight: bold;
+      color: #ffffff;
+    }
+
+    .entry-role {
+      font-size: 0.82rem;
+      color: #574338;
+      margin-bottom: 0.4rem;
+    }
+
+    .entry-date {
+      font-size: 0.75rem;
+      color: #ffffff;
+      white-space: nowrap;
+      text-align: right;
+      padding-top: 2px;
+    }
+
+    .entry-location {
+      font-size: 0.75rem;
+      color: #ffffff;
+      text-align: right;
+      grid-column: 2;
+    }
+
+    .entry-desc {
+      grid-column: 1 / -1;
+      font-size: 0.8rem;
+      color: #ffffff;
+      line-height: 1.65;
+      margin-top: 0.35rem;
+    }
+
+    .entry-desc ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .entry-desc ul li::before {
+      content: "— ";
+      color: #574338;
+    }
+
+    .entry-desc ul li {
+      margin-bottom: 0.25rem;
+    }
+
+    /* ── Nav link back to projects ── */
+    .back-link {
+      display: inline-block;
+      font-size: 0.8rem;
+      color: #ffffff;
+      text-decoration: none;
+      margin-bottom: 1.5rem;
+    }
+
+    .back-link:hover {
+      color: #574338;
+    }
+
+    @media (max-width: 500px) {
+      .entry {
+        grid-template-columns: 1fr;
+      }
+      .entry-date,
+      .entry-location {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="terminal text-box">
+
+    <a class="back-link" href="index.html">← home</a>
+
+    <div class="prompt">
+      <span class="prompt-host">stellaharden:</span><span class="prompt-path">about</span>
+    </div>
+
+    <div class="cv-header">
+      <div class="cv-name">Stella Harden</div>
+      <div class="cv-title">I am...</div>
+      </div>
+    </div> <!-- cv-header now closed -->
+
+    <div class="section">
+      <div class="section-label">Projects</div>
+
+      <div class="entry">
+        <div class="entry-org">Title</div>
+        <div class="entry-date"> </div>
+        <div class="entry-role"> </div>
+        <div class="entry-location"> </div>
+        <div class="entry-desc">Details</div>
+      </div> <!-- each entry closed before the next -->
+
+      <div class="entry">
+        <div class="entry-org">Title</div>
+        <div class="entry-date"> </div>
+        <div class="entry-role"> </div>
+        <div class="entry-location"> </div>
+        <div class="entry-desc">Details</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-org">Title</div>
+        <div class="entry-date"> </div>
+        <div class="entry-role"> </div>
+        <div class="entry-location"> </div>
+        <div class="entry-desc">Details</div>
+      </div>
+    </div>
+
+  </div> <!-- closes terminal/text-box -->
+</body>
+</html>
