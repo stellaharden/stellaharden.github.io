@@ -70,6 +70,34 @@
       color: #ffffff;
       font-weight: bold;
     }
+    html {
+  scroll-behavior: smooth;
+}
+
+.sidebar {
+  align-self: start;
+  position: sticky;
+  top: 2rem;
+}
+
+.jump-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: 0.8rem;
+  padding-left: 1rem;
+}
+
+.jump-nav a {
+  font-size: 0.8rem;
+  color: #ffffff;
+  text-decoration: none;
+  text-transform: lowercase;
+}
+
+.jump-nav a:hover {
+  color: #3e2f27;
+}
 
     /* ── Content header ── */
     .cv-header {
@@ -281,7 +309,6 @@
           <a href="cv.html" class="active">cv</a>
         </nav>
       <nav class="jump-nav" aria-label="Jump to section">
-    <div class="jump-label">jump to</div>
     <a href="#education">Education</a>
     <a href="#publications">Publications</a>
     <a href="#conference-papers">Refereed Conference Papers</a>
